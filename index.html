@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dedy Dwi Putra — Head of BI & Data Warehouse</title>
+  <meta name="description" content="Dedy Dwi Putra — Enterprise Data & BI leader with 14+ years turning fragmented data into decisions. Data Warehouse architecture, Power BI, AI chatbot.">
+  <meta property="og:title" content="Dedy Dwi Putra — Head of BI & Data Warehouse">
+  <meta property="og:description" content="14+ years turning fragmented, siloed data into decisions. Unified 20+ Lippo Group entities onto one data platform.">
+  <meta property="og:image" content="assets/img/dedy.jpg">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23132238'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia' font-size='30' font-weight='700' fill='%23e3a33b'%3EDD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // set theme before paint to avoid flash
+    (function () {
+      try {
+        var t = localStorage.getItem('dd-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">DD</span><span class="brand-name">Dedy Dwi Putra</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#impact">Impact</a>
+      <a href="#platform">Platform</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn btn-small" href="#contact">Contact</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span> Head of Business Intelligence &amp; Data Warehouse · Lippo Indonesia</p>
+          <h1 class="display reveal">From <em>guessing</em><br>to <span class="underline">knowing.</span></h1>
+          <p class="lede reveal">I'm <strong>Dedy Dwi Putra</strong> — an enterprise data &amp; BI leader with 14+ years turning fragmented, siloed data into decisions that move businesses forward. I build BI capabilities from zero, set group-wide standards, and now put <strong>AI</strong> in front of the data warehouse so people can simply <em>ask</em>.</p>
+          <p class="role-line reveal mono">currently: <span id="roleRotator" aria-live="polite">Enterprise Data Architect</span><span class="caret">▍</span></p>
+          <div class="hero-cta reveal">
+            <a class="btn" href="#experience">See my work</a>
+            <button class="btn btn-ghost" type="button" data-open-chat>Ask my AI assistant →</button>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile summary">
+          <div class="photo-frame">
+            <img src="assets/img/dedy.jpg" alt="Portrait of Dedy Dwi Putra" width="299" height="299">
+            <span class="stamp mono">EST. 2010</span>
+          </div>
+          <div class="console mono" aria-label="Career query">
+            <div class="console-bar"><i></i><i></i><i></i><span>career.sql</span></div>
+            <pre id="consoleOut"></pre>
+          </div>
+        </aside>
+      </div>
+      <a class="scroll-cue mono" href="#impact">scroll ↓</a>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section class="section" id="impact">
+      <div class="section-head">
+        <span class="kicker mono">01 / Impact</span>
+        <h2>Numbers that changed how people work.</h2>
+      </div>
+      <div class="metrics">
+        <article class="metric reveal">
+          <div class="metric-val"><span class="count" data-to="14">0</span>+</div>
+          <p>years in data &amp; BI across healthcare, hospitality, real estate, F&amp;B, retail, education, finance &amp; aviation</p>
+        </article>
+        <article class="metric reveal">
+          <div class="metric-val"><span class="count" data-to="20">0</span>+</div>
+          <p>Lippo Group entities unified into one trusted data warehouse</p>
+        </article>
+        <article class="metric reveal">
+          <div class="metric-val"><span class="count" data-to="6">0</span>+</div>
+          <p>business units running on shared BI &amp; DWH standards</p>
+        </article>
+        <article class="metric reveal">
+          <div class="metric-val">5d<span class="arrow">→</span>1d</div>
+          <p>monthly financial reporting cycle at Matahari Department Store</p>
+        </article>
+        <article class="metric reveal">
+          <div class="metric-val">3d<span class="arrow">→</span>0</div>
+          <p>manual prep at Cap Lang — 2–3 days of work became real-time</p>
+        </article>
+        <article class="metric reveal">
+          <div class="metric-val"><span class="count" data-to="100">0</span>%</div>
+          <p>manual data re-entry eliminated at Lion Air</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORM DIAGRAM ============ -->
+    <section class="section section-alt" id="platform">
+      <div class="section-head">
+        <span class="kicker mono">02 / The platform</span>
+        <h2>One warehouse. Many businesses. Answers on demand.</h2>
+        <p class="section-sub">Hover or tap a business unit to trace its data from source to decision.</p>
+      </div>
+
+      <div class="flow reveal" id="flow">
+        <div class="flow-col flow-sources" role="list" aria-label="Business units">
+          <button class="node src" data-bu="lippoland" role="listitem">LippoLand <small>Real estate</small></button>
+          <button class="node src" data-bu="siloam" role="listitem">Siloam <small>Healthcare</small></button>
+          <button class="node src" data-bu="aryaduta" role="listitem">Aryaduta <small>Hospitality</small></button>
+          <button class="node src" data-bu="nobu" role="listitem">Nobu Bank <small>Financial services</small></button>
+          <button class="node src" data-bu="mppa" role="listitem">MPPA <small>Retail</small></button>
+          <button class="node src" data-bu="ypph" role="listitem">YPPH <small>Education</small></button>
+        </div>
+
+        <svg class="flow-lines" id="flowLines" aria-hidden="true"></svg>
+
+        <div class="flow-col flow-core">
+          <div class="node core" id="coreNode">
+            <span class="mono core-label">ENTERPRISE DWH</span>
+            <strong>Single source of truth</strong>
+            <ul class="mono">
+              <li>ingest → staging</li>
+              <li>model → star schema</li>
+              <li>govern → access control</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flow-col flow-outputs">
+          <div class="node out" data-out="pbi">Power BI dashboards <small>daily ops · C-level reviews</small></div>
+          <div class="node out" data-out="self">Self-service analytics <small>less IT dependency</small></div>
+          <div class="node out out-ai" data-out="ai">AI chatbot <small>ask in plain language</small></div>
+        </div>
+      </div>
+      <p class="flow-caption mono" id="flowCaption">20+ entities · 6+ business units · 1 platform</p>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <span class="kicker mono">03 / Experience</span>
+        <h2>Building BI from zero — four times over.</h2>
+      </div>
+
+      <div class="exp" id="exp">
+        <div class="exp-tabs" role="tablist" aria-label="Employers">
+          <button role="tab" aria-selected="true" aria-controls="job-lippo" id="tab-lippo" class="exp-tab">
+            <span class="mono">2022 — now</span>Lippo Indonesia
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="job-borden" id="tab-borden" class="exp-tab" tabindex="-1">
+            <span class="mono">2017 — 2022</span>Borden Eagle (Cap Lang)
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="job-matahari" id="tab-matahari" class="exp-tab" tabindex="-1">
+            <span class="mono">2015 — 2017</span>Matahari Dept. Store
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="job-lion" id="tab-lion" class="exp-tab" tabindex="-1">
+            <span class="mono">2010 — 2014</span>Lion Mentari Airlines
+          </button>
+          <span class="exp-indicator" aria-hidden="true"></span>
+        </div>
+
+        <div class="exp-panels">
+          <article class="exp-panel" role="tabpanel" id="job-lippo" aria-labelledby="tab-lippo">
+            <h3>Head of Business Intelligence &amp; Data Warehouse <span>— CEO Office</span></h3>
+            <p class="exp-meta mono">PT. Lippo Indonesia Tbk · Karawaci, Tangerang · Jun 2022 – Present</p>
+            <ul>
+              <li>Unified <strong>20+ Lippo Group entities across 6+ business units</strong> — including LippoLand, Siloam, Aryaduta Hotels, Nobu Bank, MPPA and YPPH Education — into a single, reliable data platform, ending years of fragmented and inconsistent reporting.</li>
+              <li>Power BI dashboards built by the team are used <strong>every day</strong> by retail operations, and every week and month by finance and C-level leadership to decide before opportunities are missed.</li>
+              <li>Established group-wide BI &amp; DWH standards and rolled them out through 1–2 embedded BI/DWH practitioners in each business unit — creating consistency, accountability and a shared language for data.</li>
+              <li>Drove the shift from manual, one-off reporting to <strong>self-service, always-on analytics</strong>, reducing dependency on IT for routine data requests.</li>
+              <li>Developed an <strong>AI chatbot</strong> on the group BI portal so business users can ask questions in plain language and get answers straight from the data warehouse.</li>
+              <li>Leading the 2026–2027 data platform roadmap: more business units and AI-driven, predictive analytics at group level.</li>
+            </ul>
+          </article>
+
+          <article class="exp-panel" role="tabpanel" id="job-borden" aria-labelledby="tab-borden" hidden>
+            <h3>Information System Manager</h3>
+            <p class="exp-meta mono">PT. Borden Eagle Indonesia (Cap Lang) · BSD, Tangerang · Sep 2017 – Jun 2022</p>
+            <ul>
+              <li>Built the company's <strong>first-ever BI and Data Warehouse</strong> from scratch. Work that took 2–3 days by hand became instant and real-time.</li>
+              <li>Introduced Power BI to an organization using BI tools for the first time — driving full adoption and data-driven habits in daily operations.</li>
+              <li>Gave management a single, real-time view of sales, distribution and marketing performance — removing the blind spots that delayed responses to the market.</li>
+              <li><strong>Best Employee Award — 2020 &amp; 2021</strong>, recognized for business impact delivered, not just systems built.</li>
+            </ul>
+          </article>
+
+          <article class="exp-panel" role="tabpanel" id="job-matahari" aria-labelledby="tab-matahari" hidden>
+            <h3>MIS Assistant Manager</h3>
+            <p class="exp-meta mono">Matahari Department Store · Lippo Karawaci, Tangerang · Apr 2015 – Aug 2017</p>
+            <ul>
+              <li>Cut the monthly financial reporting cycle <strong>from 5 days to 1 day</strong>.</li>
+              <li>Reduced stock discrepancies across <strong>50+ stores</strong> by improving QC systems — fixing a pain point that had persisted for years.</li>
+              <li>Delivered management dashboards used in weekly and monthly business reviews across the retail network.</li>
+            </ul>
+          </article>
+
+          <article class="exp-panel" role="tabpanel" id="job-lion" aria-labelledby="tab-lion" hidden>
+            <h3>MIS Programmer</h3>
+            <p class="exp-meta mono">PT. Lion Mentari Airlines · Gajah Mada, Jakarta · Jul 2010 – May 2014</p>
+            <ul>
+              <li>Eliminated <strong>100% of manual data re-entry</strong> between the core airline system and internal platforms.</li>
+              <li>Built a ticketing and analytics system for Lion Tour — the travel division's first real-time view of bookings and revenue.</li>
+              <li>Developed financial applications with embedded reporting that delivered audit-ready numbers to executives without manual compilation.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="section-head">
+        <span class="kicker mono">04 / Selected work</span>
+        <h2>What I've built.</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project project-feature reveal">
+          <div class="project-tag mono">NEW · Generative AI</div>
+          <h3>AI Data Chatbot for the BI Portal</h3>
+          <p>A conversational assistant that lets managers ask business questions in plain language — <em>"How were sales this month vs last year?"</em> — and get answers straight from the enterprise data warehouse, without opening a dashboard or waiting for a report.</p>
+          <ul class="bullets">
+            <li>LLM turns natural-language questions into governed queries over curated SQL Server views</li>
+            <li>Query layer migrated from DAX to SQL for faster, more accurate answers</li>
+            <li>Respects the same access rules as the dashboards</li>
+          </ul>
+          <div class="chips"><span>LLM</span><span>Python</span><span>SQL Server</span><span>Prompt engineering</span><span>BI Portal</span></div>
+          <button class="btn btn-small" type="button" data-open-chat>Try a mini version →</button>
+          <div class="chat-preview mono" aria-hidden="true">
+            <p class="q">› sales this month vs last year?</p>
+            <p class="a">Querying the data warehouse… <b>answer + chart in seconds</b></p>
+            <p class="q">› top 5 stores by margin?</p>
+            <p class="a">Ranking stores… <b>done</b></p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-tag mono">Enterprise DWH</div>
+          <h3>Lippo Group Unified Data Warehouse</h3>
+          <p>The group's first unified DWH: 20+ entities, 6+ business units, one trusted platform with shared standards and access control.</p>
+          <div class="chips"><span>SQL Server</span><span>PostgreSQL</span><span>Pipelines</span><span>Governance</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-tag mono">Analytics</div>
+          <h3>Executive &amp; Retail Power BI Suite</h3>
+          <p>Dashboards embedded in daily retail operations and weekly/monthly C-level reviews — finance, sales, inventory and AR.</p>
+          <div class="chips"><span>Power BI</span><span>DAX</span><span>Semantic models</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-tag mono">From zero</div>
+          <h3>Cap Lang BI &amp; DWH</h3>
+          <p>First-ever BI at Borden Eagle: real-time sales, distribution and marketing view; 2–3 days of manual work → instant.</p>
+          <div class="chips"><span>Power BI</span><span>Data Warehouse</span><span>Change mgmt</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-tag mono">Systems</div>
+          <h3>Lion Tour Ticketing &amp; Analytics</h3>
+          <p>Ticketing system plus the travel division's first real-time view of bookings and revenue.</p>
+          <div class="chips"><span>App dev</span><span>Integration</span><span>Reporting</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <span class="kicker mono">05 / Toolkit</span>
+        <h2>Technical depth, leadership range.</h2>
+      </div>
+      <div class="filter mono" role="group" aria-label="Filter skills">
+        <button class="filter-btn is-active" data-filter="all" aria-pressed="true">all</button>
+        <button class="filter-btn" data-filter="data" aria-pressed="false">data &amp; platform</button>
+        <button class="filter-btn" data-filter="bi" aria-pressed="false">bi &amp; analytics</button>
+        <button class="filter-btn" data-filter="ai" aria-pressed="false">ai</button>
+        <button class="filter-btn" data-filter="lead" aria-pressed="false">leadership</button>
+      </div>
+      <ul class="skills" id="skillList">
+        <li data-cat="data">Enterprise Data Warehouse Architecture</li>
+        <li data-cat="data">Data Integration &amp; Pipeline Automation</li>
+        <li data-cat="data">SQL Server</li>
+        <li data-cat="data">PostgreSQL</li>
+        <li data-cat="data">ClickHouse</li>
+        <li data-cat="data">Microsoft Fabric &amp; Azure Cloud</li>
+        <li data-cat="data">Data Governance &amp; Access Control</li>
+        <li data-cat="bi">Business Intelligence &amp; Analytics</li>
+        <li data-cat="bi">Power BI</li>
+        <li data-cat="bi">Tableau</li>
+        <li data-cat="bi">Semantic Modeling (DAX / SSAS)</li>
+        <li data-cat="bi">Executive Dashboard Design</li>
+        <li data-cat="ai">AI Chatbot Development</li>
+        <li data-cat="ai">LLM &amp; Prompt Engineering</li>
+        <li data-cat="ai">AI-Driven &amp; Predictive Analytics</li>
+        <li data-cat="lead">Building &amp; Scaling BI Teams</li>
+        <li data-cat="lead">Cross-BU BI/DWH Collaboration</li>
+        <li data-cat="lead">Stakeholder Alignment</li>
+        <li data-cat="lead">Translating Data into Decisions</li>
+        <li data-cat="lead">Digital Transformation Leadership</li>
+        <li data-cat="lead">Process Automation &amp; Innovation</li>
+      </ul>
+
+      <div class="cards-3">
+        <div class="mini-card reveal">
+          <span class="kicker mono">Education</span>
+          <h4>M.Sc. Computer Science</h4>
+          <p>Esa Unggul University · 2023 · GPA 3.78/4.00</p>
+          <h4>B.Sc. Computer Science</h4>
+          <p>STMIK Inti Indonesia · 2012 · GPA 3.04/4.00</p>
+        </div>
+        <div class="mini-card reveal">
+          <span class="kicker mono">Languages</span>
+          <h4>Indonesian</h4><p>Native</p>
+          <h4>English</h4><p>Professional working proficiency</p>
+        </div>
+        <div class="mini-card mini-award reveal">
+          <span class="kicker mono">Recognition</span>
+          <div class="award">★</div>
+          <h4>Best Employee Award</h4>
+          <p>2020 &amp; 2021 · PT. Borden Eagle Indonesia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <span class="kicker mono">06 / Contact</span>
+      <h2 class="display-sm">Let's turn your data<br>into <em>decisions.</em></h2>
+      <div class="contact-row">
+        <a class="contact-link" href="mailto:dedy.dwiputra@gmail.com">
+          <span class="mono">email</span>dedy.dwiputra@gmail.com
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/dedy-dwi-putra" target="_blank" rel="noopener">
+          <span class="mono">linkedin</span>in/dedy-dwi-putra ↗
+        </a>
+        <div class="contact-link">
+          <span class="mono">based in</span>Lippo Karawaci, Tangerang
+        </div>
+      </div>
+      <button class="btn btn-ghost copy-btn" id="copyEmail" type="button">Copy email</button>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Dedy Dwi Putra</span>
+    <span>Hand-built · hosted free on GitHub Pages</span>
+  </footer>
+
+  <!-- ============ CHAT WIDGET ============ -->
+  <button class="chat-fab" id="chatFab" aria-label="Open AI assistant" aria-expanded="false" aria-controls="chatPanel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><circle cx="9" cy="10.5" r=".9"/><circle cx="12" cy="10.5" r=".9"/><circle cx="15" cy="10.5" r=".9"/></svg>
+    <span>Ask me</span>
+  </button>
+
+  <section class="chat" id="chatPanel" role="dialog" aria-label="Ask about Dedy" hidden>
+    <header class="chat-head">
+      <div>
+        <strong>Ask about Dedy</strong>
+        <span class="mono">demo · runs in your browser, no data sent</span>
+      </div>
+      <button class="icon-btn" id="chatClose" aria-label="Close assistant">✕</button>
+    </header>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <div class="chat-suggest" id="chatSuggest"></div>
+    <form class="chat-form" id="chatForm" autocomplete="off">
+      <label class="sr-only" for="chatInput">Your question</label>
+      <input id="chatInput" type="text" placeholder="e.g. What did he build at Lippo?" maxlength="200">
+      <button class="btn btn-small" type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
