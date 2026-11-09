@@ -118,12 +118,15 @@
   /* ---------- platform flow diagram ---------- */
   var flow = $('#flow'), svg = $('#flowLines'), core = $('#coreNode'), caption = $('#flowCaption');
   var buInfo = {
-    lippoland: 'LippoLand · real estate — sales, AR, inventory → DWH → monthly business review',
-    siloam: 'Siloam · healthcare — operational & financial data on the group platform',
-    aryaduta: 'Aryaduta · hospitality — hotel performance in the same group view',
-    nobu: 'Nobu Bank · financial services — balance sheet, P&L and ratios',
-    mppa: 'MPPA · retail — dashboards used daily by store operations',
-    ypph: 'YPPH · education — consolidated into group reporting'
+    retail: 'Retail — sales & store dashboards used daily by operations',
+    health: 'Healthcare — operational & financial data on the group platform',
+    b2b: 'B2B — sales, inventory and receivables in one view',
+    re: 'Real estate — sales, AR, inventory → monthly business review',
+    life: 'Lifestyle — performance tracked in the same group view',
+    fin: 'Financial services — balance sheet, P&L and ratios',
+    inv: 'Investment — portfolio reporting consolidated at group level',
+    edu: 'Education — consolidated into group reporting',
+    others: 'Other business units across multiple sectors — same standards, same platform'
   };
   var defaultCaption = caption.textContent;
 
@@ -220,7 +223,7 @@
     { k: ['who', 'about', 'summary', 'siapa', 'profile', 'profil', 'yourself'],
       a: 'Dedy Dwi Putra is Head of Business Intelligence & Data Warehouse at the CEO Office of PT. Lippo Indonesia Tbk — an enterprise data & BI leader with 14+ years across healthcare, hospitality, real estate, F&B, retail, education, financial services and aviation.' },
     { k: ['lippo', 'current', 'now', 'sekarang', 'dwh', 'warehouse', 'entities', 'entitas', 'unify', 'unified'],
-      a: 'At Lippo (2022–now) he built the group\'s first unified data warehouse: 20+ entities across 6+ business units — LippoLand, Siloam, Aryaduta, Nobu Bank, MPPA, YPPH — on one trusted platform, with group-wide BI/DWH standards.' },
+      a: 'At Lippo (2022–now) he built the group\'s first unified data warehouse: 20+ entities across 6+ business units — retail, healthcare, B2B, real estate, lifestyle, financial services, investment and education — on one trusted platform, with group-wide BI/DWH standards.' },
     { k: ['chatbot', 'ai', 'llm', 'gpt', 'claude', 'genai', 'bot', 'artificial'],
       a: 'Dedy developed an AI chatbot on the Lippo BI portal: business users ask questions in plain language and get answers straight from the data warehouse, via curated SQL Server views. He moved its query layer from DAX to SQL for speed and accuracy. (I\'m a small rule-based demo of that idea!)' },
     { k: ['power bi', 'powerbi', 'dashboard', 'tableau', 'report', 'laporan', 'dax'],

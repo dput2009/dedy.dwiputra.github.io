@@ -205,7 +205,10 @@ h4 { font-weight: 600; margin: 14px 0 2px; font-size: 16px; }
   transition: transform .2s, border-color .2s, background .2s, opacity .3s;
 }
 .node small { display: block; font-weight: 400; font-size: 12.5px; color: var(--muted); }
-.node.src { cursor: pointer; }
+.node.src { cursor: pointer; padding: 9px 16px; }
+.flow-sources { gap: 8px; }
+.node-others { border-style: dashed; background: transparent; box-shadow: none; font-weight: 500; }
+@media (max-width: 960px) { .node-others { grid-column: 1 / -1; } }
 .node.src:hover, .node.src.is-hot { transform: translateX(6px); border-color: var(--accent); }
 .node.is-dim { opacity: .45; }
 .node.core {
