@@ -208,6 +208,31 @@
     });
   });
 
+  /* ---------- chess board (drawn from the FEN in data-fen) ---------- */
+  (function () {
+    var board = $('#chessBoard');
+    if (!board) return;
+    var glyph = { k: '\u265A', q: '\u265B', r: '\u265C', b: '\u265D', n: '\u265E', p: '\u265F' };
+    var hot = [board.dataset.from, board.dataset.to], html = '';
+    board.dataset.fen.split('/').forEach(function (row, y) {
+      var x = 0, pieces = [];
+      row.split('').forEach(function (ch) {
+        if (/\d/.test(ch)) { x += +ch; return; }
+        pieces.push([ch, x++]);
+      });
+      for (var f = 0; f < 8; f++) {
+        html += '<rect class="' + ((f + y) % 2 ? 'sq-d' : 'sq-l') + '" x="' + f + '" y="' + y + '" width="1.01" height="1.01"/>';
+        if (hot.indexOf('abcdefgh'[f] + (8 - y)) > -1) html += '<rect class="sq-hot" x="' + f + '" y="' + y + '" width="1" height="1"/>';
+      }
+      pieces.forEach(function (p) {
+        var low = p[0].toLowerCase();
+        // U+FE0E keeps phones from swapping the pawn for an emoji
+        html += '<text class="' + (p[0] === low ? 'pc-b' : 'pc-w') + '" x="' + (p[1] + .5) + '" y="' + (y + .8) + '">' + glyph[low] + '\uFE0E</text>';
+      });
+    });
+    board.innerHTML = html;
+  })();
+
   /* ---------- copy email ---------- */
   $('#copyEmail').addEventListener('click', function () {
     var b = this, email = 'dedy.dwiputra@gmail.com';
@@ -245,13 +270,17 @@
     { k: ['team', 'lead', 'manage', 'tim', 'leadership'],
       a: 'He builds and scales BI teams and set up 1–2 embedded BI/DWH practitioners per business unit, aligned on shared standards across the group.' },
     { k: ['contact', 'email', 'hire', 'reach', 'linkedin', 'kontak', 'hubungi'],
-      a: 'Email <a href="mailto:dedy.dwiputra@gmail.com">dedy.dwiputra@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/dedy-dwi-putra" target="_blank" rel="noopener">LinkedIn</a>.' },
+      a: 'Email <a href="mailto:dedy.dwiputra@gmail.com">dedy.dwiputra@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/dedy-dwi-putra-71617286" target="_blank" rel="noopener">LinkedIn</a>.' },
     { k: ['cv', 'resume', 'pdf', 'download'],
-      a: 'For a full CV, email <a href="mailto:dedy.dwiputra@gmail.com">dedy.dwiputra@gmail.com</a> or message him on <a href="https://www.linkedin.com/in/dedy-dwi-putra" target="_blank" rel="noopener">LinkedIn</a>.' },
+      a: 'For a full CV, email <a href="mailto:dedy.dwiputra@gmail.com">dedy.dwiputra@gmail.com</a> or message him on <a href="https://www.linkedin.com/in/dedy-dwi-putra-71617286" target="_blank" rel="noopener">LinkedIn</a>.' },
+    { k: ['approach', 'solve', 'problem', 'process', 'workflow', 'method', 'how does he work', 'forward deployed', 'forward-deployed', 'fde', 'cara kerja', 'cara pikir', 'alur kerja', 'masalah'],
+      a: 'He leads his team from the process outward: follow the work from its origin, find the first place it breaks, agree with the owners on what "right" means, ship something small, then stay until it\'s used. <a href="#approach">See the five steps</a>.' },
+    { k: ['chess', 'catur', 'hobby', 'hobbies', 'hobi', 'bidak', 'fun', 'free time'],
+      a: 'Dedy plays chess for fun, and he built Bidak, an online chess app with challenges by link, a computer opponent, leagues and game review. The code is on <a href="https://github.com/dput2009/chess-app" target="_blank" rel="noopener">GitHub</a>.' },
     { k: ['language', 'english', 'bahasa'],
       a: 'Indonesian (native) and English (professional working proficiency).' }
   ];
-  var SUGGEST = ['What did he build at Lippo?', 'Tell me about the AI chatbot', 'Skills?', 'Career path', 'How to contact?'];
+  var SUGGEST = ['What did he build at Lippo?', 'Tell me about the AI chatbot', 'How does he solve problems?', 'Hobbies?', 'Skills?', 'Career path', 'How to contact?'];
 
   var fab = $('#chatFab'), panel = $('#chatPanel'), log = $('#chatLog'), form = $('#chatForm'), input = $('#chatInput');
   var greeted = false;

@@ -37,6 +37,7 @@
       <a href="#impact">Impact</a>
       <a href="#platform">Platform</a>
       <a href="#experience">Experience</a>
+      <a href="#approach">How I work</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -164,7 +165,7 @@
     <section class="section" id="experience">
       <div class="section-head">
         <span class="kicker mono">03 / Experience</span>
-        <h2>Building BI from zero — four times over.</h2>
+        <h2>Building BI from zero, twice.</h2>
       </div>
 
       <div class="exp" id="exp">
@@ -232,10 +233,46 @@
       </div>
     </section>
 
+    <!-- ============ APPROACH ============ -->
+    <section class="section" id="approach">
+      <div class="section-head">
+        <span class="kicker mono">04 / How I work</span>
+        <h2>Understand the process. Then build.</h2>
+        <p class="section-sub approach-sub">Most reporting problems turn out to be process problems. So I run BI the way forward-deployed teams work: my people are embedded in the business units, beside the owners of the problem, from the first question until the fix is part of their day.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <h3>Start where the process starts.</h3>
+          <p class="step-do">We follow the work from its origin: who enters the data, which job moves it, which rule changes it. I expect my team to understand the process before anyone proposes a fix.</p>
+          <p class="step-proof"><span class="mono">Matahari</span>Stock discrepancies across 50+ stores came down by improving the QC system behind them.</p>
+        </li>
+        <li class="step reveal">
+          <h3>Find the first place it breaks.</h3>
+          <p class="step-do">We compare each layer with the source until we reach the first point where the numbers part. I ask for that evidence before I approve a fix.</p>
+          <p class="step-proof"><span class="mono">Lippo</span>AI agents check source, staging and warehouse, then report the first layer that disagrees.</p>
+        </li>
+        <li class="step reveal">
+          <h3>Agree on what “right” means.</h3>
+          <p class="step-do">Which source wins, which rule applies, who signs off. I settle that with business owners and leadership before the team builds.</p>
+          <p class="step-proof"><span class="mono">Lippo</span>One set of BI &amp; DWH standards, shared by 6+ business units.</p>
+        </li>
+        <li class="step reveal">
+          <h3>Ship something small, then widen it.</h3>
+          <p class="step-do">The first version goes to a test area, where users check it against numbers they already trust. Once they agree, I approve production and we widen the scope.</p>
+          <p class="step-proof"><span class="mono">Lippo</span>One platform now covers 20+ entities, and the 2026–2027 roadmap adds more business units.</p>
+        </li>
+        <li class="step reveal">
+          <h3>Stay until it's used.</h3>
+          <p class="step-do">I count a project as done when people use it. We prove the result with before-and-after numbers, monitor it, and document it so it never depends on one person.</p>
+          <p class="step-proof"><span class="mono">Cap Lang</span>The company's first BI became part of daily operations, and 2–3 days of manual work became real-time.</p>
+        </li>
+      </ol>
+    </section>
+
     <!-- ============ PROJECTS ============ -->
     <section class="section section-alt" id="projects">
       <div class="section-head">
-        <span class="kicker mono">04 / Selected work</span>
+        <span class="kicker mono">05 / Selected work</span>
         <h2>What I've built.</h2>
       </div>
 
@@ -286,13 +323,33 @@
           <p>Ticketing system plus the travel division's first real-time view of bookings and revenue.</p>
           <div class="chips"><span>App dev</span><span>Integration</span><span>Reporting</span></div>
         </article>
+
+        <article class="project project-chess reveal" id="bidak">
+          <div class="chess-copy">
+            <div class="project-tag mono">Off the clock · Chess</div>
+            <h3>Bidak, an online chess app</h3>
+            <p>I play chess for fun, so I built a place to play it with friends: challenge someone by link, play the computer, run a league, then replay the game with an accuracy review. I planned it in phases and wrote down the decisions, the same way I work on data.</p>
+            <ul class="bullets">
+              <li>The host can't run a WebSocket server, so live moves go through Supabase Realtime. Median delay in a 16-move test: 254 ms</li>
+              <li>The server checks every move and keeps the clock. The browser only displays them</li>
+              <li>The chess engine locks while a player has a live online game</li>
+            </ul>
+            <div class="chips"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Stockfish</span><span>Claude Code</span></div>
+            <a class="btn btn-small" href="https://github.com/dput2009/chess-app" target="_blank" rel="noopener">See the code on GitHub ↗</a>
+            <p class="chess-note">Built with AI coding agents and one collaborator. The app itself is invite-only.</p>
+          </div>
+          <figure class="board-fig">
+            <svg class="board" id="chessBoard" viewBox="0 0 8 8" role="img" aria-label="Chessboard: final position of Morphy's Opera Game, with the white rook giving checkmate on d8" data-fen="1n1Rkb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2K5" data-from="d1" data-to="d8"></svg>
+            <figcaption class="mono">Morphy's Opera Game, Paris 1858 · 17. Rd8#</figcaption>
+          </figure>
+        </article>
       </div>
     </section>
 
     <!-- ============ SKILLS ============ -->
     <section class="section" id="skills">
       <div class="section-head">
-        <span class="kicker mono">05 / Toolkit</span>
+        <span class="kicker mono">06 / Toolkit</span>
         <h2>Technical depth, leadership range.</h2>
       </div>
       <div class="filter mono" role="group" aria-label="Filter skills">
@@ -326,7 +383,7 @@
         <li data-cat="lead">Process Automation &amp; Innovation</li>
       </ul>
 
-      <div class="cards-3">
+      <div class="cards-4">
         <div class="mini-card reveal">
           <span class="kicker mono">Education</span>
           <h4>M.Sc. Computer Science</h4>
@@ -345,18 +402,23 @@
           <h4>Best Employee Award</h4>
           <p>2020 &amp; 2021 · PT. Borden Eagle Indonesia</p>
         </div>
+        <div class="mini-card reveal">
+          <span class="kicker mono">Off the clock</span>
+          <h4>Chess</h4>
+          <p>I play for fun, and I built <a href="#bidak">my own chess app</a>.</p>
+        </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
-      <span class="kicker mono">06 / Contact</span>
+      <span class="kicker mono">07 / Contact</span>
       <h2 class="display-sm">Let's turn your data<br>into <em>decisions.</em></h2>
       <div class="contact-row">
         <a class="contact-link" href="mailto:dedy.dwiputra@gmail.com">
           <span class="mono">email</span>dedy.dwiputra@gmail.com
         </a>
-        <a class="contact-link" href="https://www.linkedin.com/in/dedy-dwi-putra" target="_blank" rel="noopener">
+        <a class="contact-link" href="https://www.linkedin.com/in/dedy-dwi-putra-71617286" target="_blank" rel="noopener">
           <span class="mono">linkedin</span>in/dedy-dwi-putra ↗
         </a>
         <div class="contact-link">
